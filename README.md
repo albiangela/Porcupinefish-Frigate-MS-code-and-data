@@ -26,9 +26,8 @@ The 10 selected photographs (one per porcupinefish sighting) with the two perpen
 
 | Column | Description |
 |---|---|
-| (unnamed index) | Fiji ROI measurement number, 1–20 (two rows per fish) |
 | Area, Mean, Min, Max | Fiji's default per-ROI output columns; not used in the analysis |
-| Angle | Angle of the measured line (degrees) |
+| Angle | Angle of the measured line (degrees); not used in the analysis |
 | Length | Line length in mm, after scaling (see Methods below) |
 | Filename | Source `.tif` the measurement was taken from |
 | Porcupinefish-diameter | Which body axis the row measures: `horizontal` or `vertical` |

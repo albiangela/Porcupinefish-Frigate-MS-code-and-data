@@ -2,6 +2,9 @@
 
 Code and data supporting a nature note describing a magnificent frigatebird (*Fregata magnificens*) observed hunting a porcupinefish (*Diodon* sp.) on the Pacific coast of Panama (08 December 2025, Amador Causeway).
 
+Article Title: Observation of a magnificent frigatebird (*Fregata magnificens*) capturing a porcupinefish (Diodontidae)
+Article DOI: 10.1002/ece3.74954
+
 This data is also deposited at [https://doi.org/10.17617/3.LB8PRQ](https://doi.org/10.17617/3.LB8PRQ).
 
 ## Contents

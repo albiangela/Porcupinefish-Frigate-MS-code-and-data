@@ -22,7 +22,7 @@ measured-images/fiji-tifs/
 ```
 
 ### `code/porcupine-measure-code.ipynb`
-Loads `porcupine_measures.csv`, reshapes it to one row per fish, computes the summary statistics reported in the manuscript Results, and generates the boxplots corresponding to Figure 1f (horizontal/vertical axis lengths and their average).
+Loads `porcupine_measures.csv`, reshapes it to one row per image, computes the summary statistics reported in the manuscript Results, and generates the boxplots corresponding to Figure 1f (horizontal/vertical axis lengths and their average).
 
 ### `measured-images/fiji-tifs/`
 The 10 selected photographs (one per porcupinefish sighting) with the two perpendicular line ROIs used to measure body diameter, plus the Fiji measurement export for those ROIs.
